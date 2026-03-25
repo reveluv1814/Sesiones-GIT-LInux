@@ -2,6 +2,8 @@
 
 Bienvenido/a al Curso Básico de Git. Aquí aprenderás los conceptos y comandos fundamentales para el control de versiones con Git.
 
+**Curso impartido en el año 2025**
+
 ---
 ## 👥 Facilitador
 
