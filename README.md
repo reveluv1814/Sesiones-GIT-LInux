@@ -1,18 +1,20 @@
-# 📘 Curso Básico de Git
+# 📘 Curso de Git
 
-Bienvenido/a al Curso Básico de Git. Aquí aprenderás los conceptos y comandos fundamentales para el control de versiones con Git.
+![Nucleo GNU/LINUX](https://img.shields.io/badge/Nucleo-GNU%2FLINUX-maroon)
+
+Bienvenido/a al Curso de Git. Aquí aprenderás los conceptos y comandos fundamentales para el control de versiones con Git. Abordando los conceptos básicos y necesarios sobre git y sus comandos, así como como trabajar en ramas y navegación entre ellas.
 
 ---
 ## 👥 Facilitador
 
-- [NEIL GRANEROS FLORES](https://github.com/reveluv1814)
+- [NEIL GRANEROS FLORES](www.linkedin.com/in/neil-graneros)
 
 ---
 
 ## 🔰 Grupos de estudio organizadores
 
 - GNU Núcleo Linux
-- Ctrl + Dev
+- Code Cats
 ---
 
 ## 🎯 Objetivos
@@ -27,9 +29,8 @@ Bienvenido/a al Curso Básico de Git. Aquí aprenderás los conceptos y comandos
 ## 🧱 Contenidos
 
 1. Introducción a GIT
-2. Comandos básicos de Git
-3. Repositorios locales y remotos
-4. Git en la práctica
+2. Conceptos clave
+3. Comandos básicos de Git
 
 ---
 
@@ -39,12 +40,9 @@ Bienvenido/a al Curso Básico de Git. Aquí aprenderás los conceptos y comandos
 - Conocimientos básicos de terminal
 - Editor de texto (Visual Studio Code recomendado)
 
-
----
-
-## Sesiones
-Toda los documentos de apoyo, resumen y diapositivas usadas en cada sesión se encuentran aquí:
-- [Primera sesión](./sesion-1/SESION1.md)
-- Segunda sesión
+## Archivos
+- En el archivo [HELP.md](./HELP.md) se encuentra soluciones a errores comunes al interactuar con Git.
+- En el arcchivo [COMMANDS.md](/COMMANDS.md) se encuentran los comandos necesarias para interactuar con git.
+- El archivo [EXAMPLE.md](/EXAMPLE.md) sirve para modificar y practicar con comandos de git.
 
 La Paz - Bolivia 2025 🚀
