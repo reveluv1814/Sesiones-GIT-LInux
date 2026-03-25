@@ -85,4 +85,4 @@ git push -u origin main
 
 ---
 
-🇧🇴 La Paz - Bolivia 2025
+🇧🇴 La Paz - Bolivia 2026

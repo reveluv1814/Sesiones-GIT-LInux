@@ -45,4 +45,4 @@ Bienvenido/a al Curso de Git. Aquí aprenderás los conceptos y comandos fundame
 - En el arcchivo [COMMANDS.md](/COMMANDS.md) se encuentran los comandos necesarias para interactuar con git.
 - El archivo [EXAMPLE.md](/EXAMPLE.md) sirve para modificar y practicar con comandos de git.
 
-La Paz - Bolivia 2025 🚀
+La Paz - Bolivia 2026 🚀
